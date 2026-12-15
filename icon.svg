@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="30" fill="#10223d" />
-  <circle cx="64" cy="64" r="47" fill="none" stroke="#83cbb5" stroke-width="3" />
-  <text x="64" y="83" text-anchor="middle" font-family="serif" font-size="60" fill="#f4fbf8">永</text>
+  <rect width="128" height="128" rx="30" fill="#30205d" />
+  <circle cx="64" cy="64" r="47" fill="none" stroke="#ffd36e" stroke-width="3" />
+  <text x="64" y="83" text-anchor="middle" font-family="serif" font-size="60" fill="#fff7e4">永</text>
 </svg>
 

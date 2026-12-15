@@ -1,4 +1,4 @@
-const CACHE_NAME = "youngwonje-2026-v11-search-ui";
+const CACHE_NAME = "youngwonje-2026-v12-festival-theme";
 const APP_FILES = [
   "./",
   "./index.html",

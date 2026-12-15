@@ -142,3 +142,117 @@ button { cursor: pointer; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
 
+/* Festival theme: warm violet, coral and golden accents. */
+:root {
+  --navy: #30205d;
+  --navy-2: #46337b;
+  --ink: #251c3d;
+  --muted: #77708c;
+  --line: #eae4f3;
+  --paper: #fff;
+  --canvas: #f8f5ff;
+  --mint: #ffd36e;
+  --blue: #7554cc;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 4% 20%, rgba(255, 207, 225, .35), transparent 29rem),
+    radial-gradient(ellipse at 96% 62%, rgba(219, 208, 255, .32), transparent 31rem),
+    var(--canvas);
+}
+
+.brand-mark {
+  background: linear-gradient(145deg, #e94f91, #f18c55);
+  box-shadow: 0 6px 15px rgba(221, 78, 137, .24);
+}
+
+.brand small { color: #9a8eac; }
+
+.hero {
+  background:
+    radial-gradient(circle at 83% 35%, rgba(255, 203, 103, .27), transparent 22%),
+    radial-gradient(circle at 75% 95%, rgba(222, 103, 172, .24), transparent 33%),
+    linear-gradient(118deg, #28194e, #4c3185 62%, #6b3f98);
+  box-shadow: 0 18px 38px rgba(58, 34, 102, .17);
+}
+
+.hero h1 span { color: #ffd36e; }
+.hero-caption { color: #e4dff2; }
+.hero-stamp { border-color: rgba(255, 211, 110, .72); color: #ffe2a0; }
+.hero-glow { background: rgba(246, 111, 164, .2); }
+
+.fact-card {
+  border-color: #eee7f7;
+  box-shadow: 0 6px 20px rgba(49, 30, 86, .035);
+}
+
+.fact-icon { background: #fff0f5; color: #d94c84; }
+.section-heading h2, .chat-header h2 { color: var(--ink); }
+.eyebrow.dark { color: #927eae; }
+
+.day-card, .chat-card {
+  border-color: #ebe4f4;
+  box-shadow: 0 9px 26px rgba(49, 30, 86, .055);
+}
+
+.day-label { background: #f0eaff; color: #4c3581; }
+.day-label > span { color: #8a77ad; }
+.chat-avatar { background: linear-gradient(145deg, #6546b1, #9b55ad); color: #ffe3a0; }
+.online-dot { box-shadow: 0 0 0 4px #f4eaf9; }
+
+.finder-card {
+  border-color: #d9c9f3;
+  background: linear-gradient(155deg, #fff 70%, #fbf7ff);
+  box-shadow: 0 16px 38px rgba(70, 45, 119, .11);
+}
+
+.finder-card .question-form { border-color: #ded4ee; }
+.finder-card .question-form:focus-within {
+  border-color: #9066cf;
+  box-shadow: 0 0 0 4px rgba(144, 102, 207, .14);
+}
+
+.finder-card .question-form button {
+  background: linear-gradient(145deg, #e64f91, #f17b74);
+  box-shadow: 0 4px 10px rgba(226, 79, 139, .2);
+}
+
+.finder-card .suggestions button {
+  border-color: #e5dcf2;
+  background: #f8f4ff;
+  color: #674e96;
+  transition: background .18s ease, transform .18s ease, border-color .18s ease;
+}
+
+.finder-card .suggestions button:hover {
+  transform: translateY(-1px);
+  border-color: #c2a9e7;
+  background: #f0e8ff;
+  color: #4d327f;
+}
+
+.empty-search {
+  border-color: #d7c8eb;
+  background: #fbf8ff;
+}
+
+.empty-search span { color: #8b65c6; }
+.retry-search-button { border-color: #d5c6eb; color: #634594; }
+.retry-search-button:hover { border-color: #a889d4; background: #f4eeff; }
+
+.place-result-card {
+  border-color: #e9e1f2;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 4px 14px rgba(49, 30, 86, .035);
+}
+
+.venue-badge { background: #e6f6ee; color: #28684e; }
+.place-result-date { color: #7152a6; }
+.search-hint { color: #7152a6; }
+.footer { border-color: #e7deef; color: #8e829f; }
+
+@media (prefers-reduced-motion: reduce) {
+  .finder-card .suggestions button { transition: none; }
+}
+
