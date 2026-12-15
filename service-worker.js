@@ -1,4 +1,4 @@
-const CACHE_NAME = "youngwonje-2026-v9-original-booth-names";
+const CACHE_NAME = "youngwonje-2026-v11-search-ui";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -6,8 +6,7 @@ const APP_FILES = [
   "./festival-data.js",
   "./app.js",
   "./manifest.webmanifest",
-  "./icon.svg",
-  "./festival-plan-sanitized.pdf"
+  "./icon.svg"
 ];
 
 self.addEventListener("install", (event) => {

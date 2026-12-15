@@ -3,17 +3,6 @@
   const form = document.querySelector("#finderForm");
   const input = document.querySelector("#placeInput");
   const results = document.querySelector("#placeResults");
-  const installButton = document.querySelector("#installButton");
-  let installPrompt;
-
-  document.querySelector("#programList").innerHTML = data.programs
-    .map((program) => `<span class="program-chip">${escapeHTML(program)}</span>`)
-    .join("");
-
-  function escapeHTML(value) {
-    return String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
-  }
-
   function normalize(value) {
     return String(value).toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   }
@@ -86,42 +75,33 @@
     return previous[right.length];
   }
 
-  function bestKeywordMatch(keyword, tokens, normalizedQuery) {
-    const term = normalize(keyword);
-    if (!term) return null;
-    if (normalizedQuery.includes(term)) return { score: 100 + term.length, fuzzy: false };
+  const ignoredSearchWords = new Set(["부스", "테마", "프로그램", "행사", "찾아줘", "찾아", "위치", "장소", "어디"]);
 
-    let best = null;
-    for (const token of tokens) {
-      if (term.includes(token)) {
-        const candidate = { score: 50 + token.length, fuzzy: false };
-        if (!best || candidate.score > best.score) best = candidate;
+  function matchToken(token, keywords) {
+    let exactScore = 0;
+    let fuzzyScore = 0;
+    for (const keyword of keywords) {
+      const term = normalize(keyword);
+      if (!term) continue;
+      if (term === token || term.includes(token) || (token.length >= 4 && token.includes(term))) {
+        exactScore = Math.max(exactScore, 100 + Math.min(token.length, term.length));
         continue;
       }
-
-      // Keep short words exact to avoid unrelated hits; allow one or two typos in longer names.
-      if (term.length < 3 || token.length < 3) continue;
       const termNumbers = term.match(/\d+/g) || [];
       const tokenNumbers = token.match(/\d+/g) || [];
-      if ((termNumbers.length || tokenNumbers.length) && termNumbers.join(",") !== tokenNumbers.join(",")) continue;
-      const maxDistance = Math.min(2, Math.max(1, Math.floor(term.length / 4)));
-      for (let windowSize = Math.max(2, term.length - maxDistance); windowSize <= term.length + maxDistance; windowSize += 1) {
-        if (windowSize > token.length) continue;
-        for (let start = 0; start <= token.length - windowSize; start += 1) {
-          const distance = editDistance(term, token.slice(start, start + windowSize));
-          if (distance <= maxDistance) {
-            const candidate = { score: 30 + term.length - distance * 5, fuzzy: true };
-            if (!best || candidate.score > best.score) best = candidate;
-          }
-        }
-      }
+      if (token.length < 4 || term.length < 4 || termNumbers.join(",") !== tokenNumbers.join(",")) continue;
+      if (editDistance(token, term) === 1) fuzzyScore = Math.max(fuzzyScore, 50 + token.length);
     }
-    return best;
+    if (exactScore) return { score: exactScore, fuzzy: false };
+    return fuzzyScore ? { score: fuzzyScore, fuzzy: true } : null;
   }
 
   function searchPlaces(query) {
-    const normalized = normalize(query);
-    const tokens = String(query).match(/[\p{L}\p{N}]+/gu)?.map(normalize).filter((token) => token.length >= 2) || [];
+    const tokens = [...new Set((String(query).match(/[\p{L}\p{N}]+/gu) || []).map(normalize).filter((token) => token.length >= 2 && !ignoredSearchWords.has(token)))];
+    if (!tokens.length) {
+      renderEmpty("부스나 프로그램 이름을 조금 더 구체적으로 입력해 주세요.", true);
+      return;
+    }
     const requestedGrades = tokens.map((token) => token.match(/^([1-3])학년$/)?.[1]).filter(Boolean);
     const searchablePlaces = data.places.filter((place) => {
       const placeGrade = place.id.match(/grade([1-3])/i)?.[1];
@@ -133,9 +113,9 @@
         : place.id.startsWith("community")
           ? [...place.keywords, "어울림부스", "특별부스"]
           : place.keywords;
-      const keywordMatches = keywords.map((keyword) => bestKeywordMatch(keyword, tokens, normalized)).filter(Boolean);
-      const best = keywordMatches.sort((a, b) => b.score - a.score)[0];
-      return { place, score: best?.score || 0, fuzzy: best?.fuzzy || false };
+      const tokenMatches = tokens.map((token) => matchToken(token, keywords));
+      const completeMatch = tokenMatches.every(Boolean);
+      return { place, score: completeMatch ? tokenMatches.reduce((sum, item) => sum + item.score, 0) : 0, fuzzy: completeMatch && tokenMatches.some((item) => item.fuzzy) };
     }).filter((item) => item.score > 0).sort((a, b) => b.score - a.score);
 
     if (!matches.length) {
@@ -166,25 +146,6 @@
       searchPlaces(button.dataset.search);
       input.focus();
     });
-  });
-
-  window.addEventListener("beforeinstallprompt", (event) => {
-    event.preventDefault();
-    installPrompt = event;
-    installButton.hidden = false;
-  });
-
-  installButton.addEventListener("click", async () => {
-    if (installPrompt) {
-      installPrompt.prompt();
-      await installPrompt.userChoice;
-      installPrompt = null;
-      return;
-    }
-    const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    window.alert(isIOS
-      ? "Safari의 공유 버튼을 누른 뒤 ‘홈 화면에 추가’를 선택하세요."
-      : "브라우저 메뉴(⋮ 또는 ⋯)에서 ‘앱 설치’ 또는 ‘홈 화면에 추가’를 선택하세요.");
   });
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
