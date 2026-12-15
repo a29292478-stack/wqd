@@ -1,0 +1,53 @@
+/* 개인정보 보호용 PDF 요약에 실린 부스명·장소·일정만 사용합니다. */
+window.FESTIVAL_DATA = {
+  programs: ["학급 테마 부스", "영원 어울림 부스", "올스타전", "e-스포츠 대회", "영원히 빛날 무대"],
+  places: [
+    { id: "grade1-class1", title: "1-1 강조커의 보드게임카페", keywords: ["1학년", "1-1", "강조커", "보드게임", "감자튀김", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-1 교실", detail: "보드게임도 하고 감자튀김도 먹는 학급 테마 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class2", title: "1-2 피지컬100", keywords: ["1학년", "1-2", "피지컬100", "체력미션", "모의지원"], date: "12월 23일(수) · 3교시", venue: "1-2 교실", detail: "체력 미션과 모의 지원을 안내하는 학급 테마 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class3", title: "1-3 김도영 삼겹불닭", keywords: ["1학년", "1-3", "김도영", "삼겹불닭", "삼겹살", "불닭", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-3 교실", detail: "불닭과 삼겹살을 한 번에 즐기는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class4", title: "1-4 상인이네", keywords: ["1학년", "1-4", "상인이네", "어묵", "핫도그", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-4 교실", detail: "뜨끈한 어묵과 맛있는 핫도그를 판매해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class5", title: "1-5 면가게", keywords: ["1학년", "1-5", "면가게", "매운맛", "챌린지", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-5 교실", detail: "매운맛 챌린지를 운영하는 학급 테마 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class6", title: "1-6 원고랜드", keywords: ["1학년", "1-6", "원고랜드", "딱지치기", "베이블레이드", "사격", "게임", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-6 교실", detail: "딱지치기, 베이블레이드, 사격 등 게임을 체험할 수 있어요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class7", title: "1-7 오당", keywords: ["1학년", "1-7", "오당", "도박", "돈", "위험성", "경제교육", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-7 교실", detail: "도박의 위험성과 돈의 소중함을 알아보는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class8", title: "1-8 나도 주인공", keywords: ["1학년", "1-8", "주인공", "영화", "연기", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-8 교실", detail: "영화 속 장면을 직접 연기해 보는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class9", title: "1-9 1대1 축구", keywords: ["1학년", "1-9", "축구", "1대1", "대결", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-9 교실", detail: "3분 동안 펼치는 1대1 축구 대결이에요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class10", title: "1-10 너프 아레나", keywords: ["1학년", "1-10", "너프", "아레나", "3대3", "게임", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-10 교실", detail: "교실에서 즐기는 3대3 너프건 게임이에요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade1-class11", title: "1-11 아ZOO라장", keywords: ["1학년", "1-11", "아주라장", "동물", "분장", "테마부스", "학급부스"], date: "12월 23일(수) · 3교시", venue: "1-11 교실", detail: "동물로 분장한 친구들을 만나고 게임을 하는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class1", title: "2-1 소떡소떡", keywords: ["2학년", "2-1", "소떡소떡", "소시지", "떡"], date: "12월 23일(수) · 2교시", venue: "2-1 교실", detail: "소시지와 떡을 함께 즐기는 먹거리 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class2", title: "2-2 확률과 선택의 경주", keywords: ["2학년", "2-2", "확률", "선택", "경주", "수학", "말"], date: "12월 23일(수) · 2교시", venue: "2-2 교실", detail: "수학으로 결과를 예측하는 말 경주 체험이에요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class3", title: "2-3 모두에게쌈", keywords: ["2학년", "2-3", "모두에게쌈", "불닭쌈", "불닭", "쌈"], date: "12월 23일(수) · 2교시", venue: "2-3 교실", detail: "불닭쌈을 판매하는 학급 테마 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class4", title: "2-4 모여봐요 똥물의숲", keywords: ["2학년", "2-4", "똥물의숲", "페이스페인팅", "동물원", "먹이"], date: "12월 23일(수) · 2교시", venue: "2-4 교실", detail: "페이스 페인팅, 동물 구경, 먹이 주기 체험을 해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class5", title: "2-5 우정리아", keywords: ["2학년", "2-5", "우정리아", "햄버거", "콜라", "치즈스틱"], date: "12월 23일(수) · 2교시", venue: "2-5 교실", detail: "햄버거, 콜라, 치즈스틱을 판매해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class6", title: "2-6 콜팝머", keywords: ["2학년", "2-6", "콜팝", "콜팝머"], date: "12월 23일(수) · 2교시", venue: "2-6 교실", detail: "콜팝머 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class7", title: "2-7 일진맛좀볼래?", keywords: ["2학년", "2-7", "일진맛좀볼래", "매운맛", "챌린지"], date: "12월 23일(수) · 2교시", venue: "2-7 교실", detail: "매운맛 챌린지를 운영해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class8", title: "2-8 축구 챌린지", keywords: ["2학년", "2-8", "축구", "챌린지", "승자", "1대1"], date: "12월 23일(수) · 2교시", venue: "2-8 교실", detail: "1대1 축구 대결을 하는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class9", title: "2-9 쫑팝", keywords: ["2학년", "2-9", "쫑팝", "콜팝", "뿌링클", "양념"], date: "12월 23일(수) · 2교시", venue: "2-9 교실", detail: "뿌링클 콜팝과 양념 콜팝을 판매해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "grade2-class10", title: "2-10 영화관", keywords: ["2학년", "2-10", "영화관", "영화", "간식"], date: "12월 23일(수) · 2교시", venue: "2-10 교실", detail: "영화를 보며 간식을 즐기는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+
+    { id: "community-science", title: "과학중점 특별부스", keywords: ["과학중점", "과학", "체험", "제작"], date: "12월 24일(목) · 2–3교시", venue: "과학실", detail: "각종 체험과 제작 활동을 해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-life-science", title: "생명과학탐구", keywords: ["생명과학", "혈액", "혈액형", "표본", "과학"], date: "12월 24일(목) · 2–3교시", venue: "스튜디오실", detail: "혈액의 모든 것: 혈액형을 확인하고 표본으로 만들어봐요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-izakaya", title: "이세계 이자카야", keywords: ["이세계", "이자카야", "일본어", "일본요리", "먹거리"], date: "12월 24일(목) · 2–3교시", venue: "기술실", detail: "일본 요리를 만나는 먹거리 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-bread-cafe", title: "붕~신카페", keywords: ["붕신카페", "붕어빵", "음료", "소쿱카페"], date: "12월 24일(목) · 2–3교시", venue: "소쿱카페", detail: "붕어빵과 다양한 음료를 즐길 수 있어요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-parent-food", title: "특별부스", keywords: ["학부모회", "특별부스", "떡볶이", "어묵", "닭강정", "팝콘", "소떡소떡"], date: "12월 24일(목) · 2–3교시", venue: "아고라실", detail: "학부모회 특별부스예요. 떡볶이, 어묵, 소떡소떡, 닭강정, 팝콘을 판매해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-health", title: "숨·시야·생명챌린지", keywords: ["숨", "시야", "생명", "챌린지", "폐활량", "안경다트", "룰렛", "cpr", "보건"], date: "12월 24일(목) · 2–3교시", venue: "음악실", detail: "폐활량, 안경 다트, 룰렛, CPR 체험 순으로 진행해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-school-escape", title: "학교탈출", keywords: ["학교탈출", "탈출", "휴대폰찾기", "vr", "게임", "프로그래밍"], date: "12월 24일(목) · 2–3교시", venue: "컴퓨터실", detail: "선생님들을 피해 휴대폰을 찾고 탈출하는 VR 게임이에요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-playground", title: "편견을 깨는 놀이터", keywords: ["편견", "놀이터", "꼼지락", "체험"], date: "12월 24일(목) · 2–3교시", venue: "통합교육실", detail: "편견은 깨고 즐거움을 더하는 체험 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-drawing", title: "드로잉상점", keywords: ["드로잉", "그림", "미술", "상점"], date: "12월 24일(목) · 2–3교시", venue: "미술실", detail: "갖고 싶은 물건을 그림으로 사는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-wbs-cinema", title: "WBS 영화관", keywords: ["wbs", "영화관", "팝콘", "콜라", "영화"], date: "12월 24일(목) · 2–3교시", venue: "알차게홀", detail: "팝콘과 콜라를 판매하는 영화관 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-market", title: "아나바다 장터", keywords: ["아나바다", "장터", "재사용", "나눔", "이노베이션"], date: "12월 24일(목) · 2–3교시", venue: "알차게홀 앞 복도", detail: "아껴 쓰고 나눠 쓰고 바꿔 쓰고 다시 쓰는 장터예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-goods", title: "웡꼬 굿즈샵", keywords: ["웡꼬", "굿즈", "학생자치회"], date: "12월 24일(목) · 2–3교시", venue: "알차게홀 앞 복도", detail: "학생자치회 특별부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-photo", title: "인생네컷", keywords: ["인생네컷", "사진", "학생자치회"], date: "12월 24일(목) · 2–3교시", venue: "알차게홀 앞 복도", detail: "학생자치회 특별부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-tarot", title: "♡율이의 타로점♡", keywords: ["율이", "타로", "운세", "재물운", "운명의상대"], date: "12월 24일(목) · 2–3교시", venue: "도서관 앞 로비", detail: "오늘의 운세, 운명의 상대, 재물운 등을 알아보는 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-library", title: "The PAGE 원마루", keywords: ["thepage", "page", "원마루", "도서부", "도서관", "문학", "지식"], date: "12월 24일(목) · 2–3교시", venue: "도서관", detail: "문학과 지식에 재미와 상품을 더한 부스예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-fitness", title: "FPS 기초 체력 검정 챌린지", keywords: ["fps", "기초체력", "체력검정", "모병관", "진로상담"], date: "12월 24일(목) · 2–3교시", venue: "인문사회융합실", detail: "기초 체력 검정과 모병관 진로 상담을 해요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-quiet", title: "꿈꾸는 잠자리(조용한 부스)", keywords: ["꿈꾸는잠자리", "조용한", "휴식", "자습"], date: "12월 24일(목) · 2–3교시", venue: "1학년 자습실", detail: "조용한 부스로 안내되어 있어요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "community-play", title: "우당탕탕 놀이마당(다트, 볼링, 사격 등)", keywords: ["우당탕탕", "놀이마당", "다트", "볼링", "사격"], date: "12월 24일(목) · 2–3교시", venue: "2-3학년구름다리", detail: "다트, 볼링, 사격 등을 할 수 있어요.", source: "개인정보 보호용 PDF 요약" },
+
+    { id: "allstar-soccer", title: "올스타전 축구", keywords: ["올스타전", "축구", "운동장"], date: "12월 23일(수) · 5–6교시", venue: "운동장", detail: "올스타전 축구 경기 장소예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "allstar-basketball", title: "올스타전 농구", keywords: ["올스타전", "농구", "체육관"], date: "12월 23일(수) · 5–6교시", venue: "체육관", detail: "올스타전 농구 경기 장소예요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "esports-lol", title: "e-스포츠 리그 오브 레전드", keywords: ["e스포츠", "이스포츠", "리그오브레전드", "롤", "lol", "더불어홀"], date: "12월 23일(수) · 5–6교시", venue: "더불어홀", detail: "e-스포츠 대회 종목과 장소가 계획서에 적혀 있어요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "esports-brawl", title: "e-스포츠 브롤스타즈", keywords: ["e스포츠", "이스포츠", "브롤스타즈", "브롤", "알차게홀"], date: "12월 23일(수) · 5–6교시", venue: "알차게홀", detail: "e-스포츠 대회 종목과 장소가 계획서에 적혀 있어요.", source: "개인정보 보호용 PDF 요약" },
+    { id: "stage", title: "영원히 빛날 무대", keywords: ["무대", "공연", "밴드", "밴드부", "관악", "복면가왕", "나락퀴즈쇼", "기수단", "댄스", "행운권", "초청공연", "체육관"], date: "12월 24일(목) · 5–7교시", venue: "체육관", detail: "무대 일정은 13:20 오프닝으로 시작해 16:25 종료·정리까지 진행돼요. 출연자 이름은 제외했어요.", source: "개인정보 보호용 PDF 요약" }
+  ]
+};
+
