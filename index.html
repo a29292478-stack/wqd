@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#10223d" />
+    <meta name="description" content="축제 프로그램과 장소를 검색하는 2026학년도 제35회 영원제 안내 앱." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>영원제 장소 찾기</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="영원제 안내 홈">
+          <span class="brand-mark" aria-hidden="true">永</span>
+          <span><strong>영원제</strong><small>FESTIVAL GUIDE</small></span>
+        </a>
+        <button class="install-button" id="installButton" type="button" aria-label="영원제 앱 설치 방법 보기">앱 설치</button>
+      </header>
+
+      <main id="home">
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <p class="eyebrow">WONJU HIGH SCHOOL · 2026</p>
+            <h1 id="heroTitle">우리들의 청춘,<br /><span>영원</span>으로 물들다</h1>
+            <p class="hero-caption">프로그램과 부스 장소를 검색하세요</p>
+          </div>
+          <div class="hero-stamp" aria-hidden="true"><span>35</span><small>YEARS</small></div>
+          <div class="hero-glow" aria-hidden="true"></div>
+        </section>
+
+        <section class="fact-strip" aria-label="축제 기본 정보">
+          <article class="fact-card">
+            <span class="fact-icon" aria-hidden="true">◷</span>
+            <div><span class="fact-label">축제 날짜</span><strong>12월 23일(수) – 24일(목)</strong></div>
+          </article>
+          <article class="fact-card">
+            <span class="fact-icon" aria-hidden="true">⌖</span>
+            <div><span class="fact-label">장소</span><strong>원주고 교내</strong></div>
+          </article>
+        </section>
+
+        <section class="guide-layout" aria-label="축제 정보와 질문">
+          <div class="info-column">
+            <div class="section-heading">
+              <div><p class="eyebrow dark">FESTIVAL INFO</p><h2>축제 한눈에 보기</h2></div>
+              <span class="source-badge">계획서 기준</span>
+            </div>
+            <div class="program-card">
+              <div class="program-heading"><span class="program-icon">✦</span><div><small>2026학년도 제35회</small><h3>영원제</h3></div></div>
+              <p class="program-theme">“우리들의 청춘, 영원(永遠)으로 물들다”</p>
+              <div class="program-list" id="programList"></div>
+              <a class="pdf-link" href="./festival-plan-sanitized.pdf" target="_blank" rel="noreferrer">
+                <span>개인정보 보호용 PDF 요약 보기</span><span aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="section-heading schedule-heading">
+              <div><p class="eyebrow dark">SCHEDULE</p><h2>주요 일정</h2></div>
+            </div>
+            <div class="day-card">
+              <div class="day-label"><span>DAY 01</span><strong>12.23 <small>수</small></strong></div>
+              <div class="day-content">
+                <p><b>학급 테마 부스</b><span>2교시 2학년 · 3교시 1학년 운영 · 각 반 교실</span></p>
+                <p><b>e-스포츠 · 올스타전</b><span>리그 오브 레전드: 더불어홀 · 브롤스타즈: 알차게홀 · 축구: 운동장 · 농구: 체육관</span></p>
+              </div>
+            </div>
+            <div class="day-card">
+              <div class="day-label"><span>DAY 02</span><strong>12.24 <small>목</small></strong></div>
+              <div class="day-content">
+                <p><b>영원 어울림 부스</b><span>2–3교시 운영 · PDF에 적힌 각 부스 장소를 검색해 보세요.</span></p>
+                <p><b>영원히 빛날 무대</b><span>5–7교시 · 체육관</span></p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="chat-card finder-card" aria-labelledby="chatTitle">
+            <div class="chat-header">
+              <div class="chat-avatar" aria-hidden="true">永</div>
+              <div><p class="eyebrow dark">FIND A PLACE</p><h2 id="chatTitle">어디로 가면 될까?</h2></div>
+              <span class="online-dot" title="기기 안에서 작동"></span>
+            </div>
+            <p class="chat-note">부스·공연·경기 이름을 검색하면 계획서에 나온 장소를 찾아드려요.</p>
+            <form class="question-form" id="finderForm">
+              <label class="sr-only" for="placeInput">찾을 축제 프로그램</label>
+              <input id="placeInput" name="place" type="search" maxlength="100" autocomplete="off" placeholder="예: 무대, 축구, 어울림 부스" required />
+              <button type="submit" aria-label="장소 찾기"><span aria-hidden="true">⌕</span></button>
+            </form>
+            <div class="suggestions" aria-label="인기 검색어">
+              <button type="button" data-search="무대">무대</button>
+              <button type="button" data-search="1학년 테마 부스">1학년 부스</button>
+              <button type="button" data-search="2학년 테마 부스">2학년 부스</button>
+              <button type="button" data-search="e스포츠">e-스포츠</button>
+              <button type="button" data-search="올스타전">올스타전</button>
+            </div>
+            <div class="place-results" id="placeResults" role="status" aria-live="polite">
+              <div class="empty-search"><span aria-hidden="true">⌖</span><p>찾고 싶은 프로그램이나 부스를 검색해 보세요.</p></div>
+            </div>
+            <p class="privacy-note">검색은 이 기기에서 처리돼요. 근거: 개인정보 보호용 PDF 요약</p>
+          </aside>
+        </section>
+
+        <footer class="footer">
+          <span>WONJU HIGH SCHOOL · YOUNGWONJE 2026</span>
+          <span>답변 근거: 제공된 운영 계획서 PDF</span>
+        </footer>
+      </main>
+    </div>
+    <script src="./festival-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
+
