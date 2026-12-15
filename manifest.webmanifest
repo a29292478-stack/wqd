@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "2026 영원제 안내",
+  "short_name": "영원제",
+  "description": "제35회 영원제 운영 계획서 기반 축제 안내",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#10223d",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
+
